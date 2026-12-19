@@ -1,6 +1,10 @@
-h2{
-    color: rgb(117, 40, 195);
+h2 {
+    color: rgb(101, 37, 196);
 }
-a,a:visited,h3{
-    color: aqua;
+
+a,a:visited,h3 {
+    color: rgb(231, 237, 72);
+}
+body {
+    background-color: gray;
 }
